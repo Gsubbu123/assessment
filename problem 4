@@ -1,0 +1,18 @@
+#Problem 4 - Sum Pairs
+
+def sum_pairs(arr, target):
+    seen = set()
+    pairs = []
+
+    for i in arr:
+        complement = target - i
+        if complement in seen:
+            pairs.append((complement, i))
+        seen.add(i)
+
+    return pairs
+
+arr = [1,2,3,4,5]
+target = 5
+
+print(sum_pairs(arr, target))
