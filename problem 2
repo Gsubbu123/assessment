@@ -1,0 +1,6 @@
+#Problem 2 - Palindrome Check Easy 10 minutes
+
+a=input("enter the sentence")#racecar
+
+b=a[0]==a[-1]
+print(b)
